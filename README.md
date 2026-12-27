@@ -14,6 +14,14 @@ Part of a collection of independent quantitative finance research tools that can
 - Cox–Ross–Rubinstein European/American tree
 - Antithetic Monte Carlo with pair-level confidence intervals
 
+## Experiment snapshot
+
+![Lattice convergence to Black–Scholes](results/figure.png)
+
+The European tree converges toward the closed-form value for this hypothetical contract. This checks numerical consistency, not market calibration.
+
+Rebuild the visualization with `python -m pip install -r requirements-plot.txt` followed by `python plot_results.py`.
+
 ## Run locally
 
 ```bash
