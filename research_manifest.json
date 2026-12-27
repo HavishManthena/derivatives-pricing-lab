@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "derivatives-pricing-lab",
+  "module": "pricing",
+  "version": "0.1.0",
+  "purpose": "Compare closed-form, tree-based and simulation-based option valuations under consistent assumptions.",
+  "capabilities": [
+    "Dividend-adjusted Black\u2013Scholes\u2013Merton calls and puts",
+    "Analytical delta, gamma, vega, theta and rho",
+    "No-arbitrage bounds and implied volatility inversion",
+    "Cox\u2013Ross\u2013Rubinstein European/American tree",
+    "Antithetic Monte Carlo with pair-level confidence intervals"
+  ],
+  "demo": "python demo.py",
+  "test": "python -m unittest discover -s tests -v",
+  "research": "docs/RESEARCH.md",
+  "input_schema": null,
+  "data_status": "synthetic or hypothetical demo; no verified live data",
+  "live_execution": false,
+  "known_limitations": "See docs/RESEARCH.md"
+}
